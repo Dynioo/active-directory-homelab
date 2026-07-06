@@ -65,28 +65,39 @@ Projekt wykonany w celach edukacyjnych, jako część budowy własnego portfolio
 
 
 ## Konfiguracja kontrolera domeny
-<img width="1024" height="768" alt="server-manager1" src="https://github.com/user-attachments/assets/bdfb77a7-4e71-4c9d-be02-f3be49f2cc8f" />
+<img width="1024" height="768" alt="1" src="https://github.com/user-attachments/assets/3213d9ea-82e4-4665-9ceb-96b85042ecfe" />
+
 
 
 
 ## Struktura domeny Active Directory
-<img width="1024" height="768" alt="ad-structure" src="https://github.com/user-attachments/assets/8fedea26-ef19-4c5b-ba07-67b4f43164a0" />
-<img width="1024" height="768" alt="ou_users" src="https://github.com/user-attachments/assets/a472605c-7fc1-4ad2-8d77-d59369d261f5" />
+<img width="1024" height="768" alt="2" src="https://github.com/user-attachments/assets/315860a8-3a98-4dad-8c82-c47063a92f58" />
+<img width="1024" height="768" alt="3" src="https://github.com/user-attachments/assets/9b18bb21-8e70-413b-ae6f-573860138bb4" />
+
+
 
 
 ## Konfiguracja usługi DNS
-<img width="1024" height="768" alt="DNS" src="https://github.com/user-attachments/assets/1dfa26d1-ede0-4592-8009-7c0d3390c2d1" />
+<img width="1024" height="768" alt="4" src="https://github.com/user-attachments/assets/0b40ea0e-2a92-4337-b5b1-e82522b6cde9" />
+
 
 ## Konfiguracja usługi DHCP
-<img width="1024" height="768" alt="DHCP" src="https://github.com/user-attachments/assets/a01e4eb4-93bc-4f00-96b1-78e2583cfb32" />
+<img width="1024" height="768" alt="5" src="https://github.com/user-attachments/assets/6834c65f-2f68-41d2-b2e7-f2fa8f504666" />
+
+
 
 ## Konfiguracja Group Policy (GPO) obejmująca mapowanie dysków sieciowych oraz udostępnianie drukarki.
-<img width="1024" height="768" alt="gpo" src="https://github.com/user-attachments/assets/2e23e4fb-e887-41d8-9814-4e1f89ee268c" />
-<img width="1024" height="768" alt="gpo1" src="https://github.com/user-attachments/assets/4353dda2-b041-47be-806f-0afb10f50737" />
-<img width="1024" height="768" alt="network_drive1" src="https://github.com/user-attachments/assets/df05ae45-e1f1-4f82-98b6-984544fe0d29" />
+<img width="1024" height="768" alt="6" src="https://github.com/user-attachments/assets/c39a2c23-7fc3-478e-af82-1cace716bbcf" />
+<img width="1024" height="768" alt="7" src="https://github.com/user-attachments/assets/1d2ba7f4-4b81-4594-b2a7-57b3cfd99928" />
+<img width="1024" height="768" alt="8" src="https://github.com/user-attachments/assets/78c9bc26-e9ec-4dc4-b1ff-eb82cc7b9759" />
+
+
 
 ## Logowanie użytkownika domenowego
-<img width="1024" height="768" alt="win11_domain" src="https://github.com/user-attachments/assets/7eaa595d-5fe7-43b1-93e2-e650081d3d2f" />
+<img width="1024" height="768" alt="9" src="https://github.com/user-attachments/assets/0040f1d2-a617-4dc5-8173-6d682cc8b004" />
+
+
+
 
 
 
